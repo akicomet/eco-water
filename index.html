@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="毎日飲む水を見直す。30種類以上のミネラルを含む、ご自宅で造るミネラルバランスウォーター。CLUB ECO WATER。">
+<title>CLUB ECO WATER｜毎日飲む水を、見直す。</title>
+
+<!-- フォント -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<!-- CSS：5ファイルに分割 -->
+<link rel="stylesheet" href="css/01_base.css">
+<link rel="stylesheet" href="css/02_common.css">
+<link rel="stylesheet" href="css/03_sections-01-05.css">
+<link rel="stylesheet" href="css/04_sections-06-10.css">
+<link rel="stylesheet" href="css/05_sections-11-15.css">
+<link rel="stylesheet" href="css/06_pc-view.css"><!-- ←PC用（768px以上で有効）削除すればスマホビューのみ -->
+<link rel="stylesheet" href="css/07_cost-sections.css"><!-- ←コスト比較セクション2箇所 -->
+<link rel="stylesheet" href="css/08_mobile-performance.css"><!-- ←スマホ最適化（削除で元の挙動に戻る）-->
+</head>
+<body>
+
+<!-- ========================================
+     ヘッダー（全ページ共通）
+======================================== -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <div class="site-header__logo">CLUB ECO WATER</div>
+    <a href="https://potapotaclub.jp/newentry/" class="site-header__cta" target="_blank" rel="noopener noreferrer">お申し込み</a>
+  </div>
+</header>
+
+<main class="lp">
+
+<!-- ========================================
+     セクション 01 ：ファーストビュー（FV）
+     ※スマホ：縦長 01_fv-hero.webp
+     ※PC（768px以上）：横長 01_fv-hero-pc.webp に自動切替
+     PC版を使わない場合は、下の sec-01__hero--pc の img タグを削除すればOK
+======================================== -->
+<section class="sec-01">
+  <img src="images/01_fv-hero.webp"
+       alt="毎日飲むその水で、本当に身体は喜んでいますか？"
+       class="sec-01__hero sec-01__hero--mobile"
+       width="1080" height="1920">
+
+  <img src="images/01_fv-hero-pc.webp"
+       alt="毎日飲むその水で、本当に身体は喜んでいますか？"
+       class="sec-01__hero sec-01__hero--pc"
+       width="1920" height="1080">
+</section>
+
+<!-- セクション 01a ：オファー先出し（FV直後） -->
+<section class="sec-14 reveal">
+  <div class="sec-14__inner">
+       <h2 class="sec-14__title">常温サーバー<br>無料提供中。</h2>
+
+    <img src="images/14_offer-server.webp"
+         alt="無料でご提供する常温サーバー"
+         class="sec-14__photo reveal"
+         width="1080" height="1080">
+
+    <div class="sec-14__price">
+      <p class="sec-14__price-label">通常価格</p>
+      <p class="sec-14__price-old">27,400<small>円（税込）</small></p>
+      <div class="sec-14__price-arrow">▼</div>
+      <p class="sec-14__price-new"><span class="zero">0</span><small>円</small></p>
+      <p class="sec-14__price-note">当サイトからのお申し込みで</p>
+    </div>
+
+    <p class="sec-14__body">
+      通常価格27,400円（税込）の<br>
+      常温サーバーを<strong>無料でご提供</strong>しています。
+      <br>IDを必ずご入力下さい
+       <br>申し込みID 383508</b> ／ 紹介者 <b>新保明子
+    </p>
+      
+    </p>
+  </div>
+</section>
+<!-- ========================================
+     セクション 01b ：コスト比較【ダイジェスト版】
+     ※FV直後・冒頭インパクト用
+     ※数字を変える場合：下の data部分を編集するだけ
+======================================== -->
+<section class="sec-01b reveal" id="cost-digest">
+  <div class="sec-01b__inner">
+    <p class="sec-01b__eyebrow">— COST —</p>
+
+    <div class="sec-01b__imagine">
+      <p class="sec-01b__imagine-q">
+        コンビニで、<br>
+        <b>500mlのお水を1本</b>。
+      </p>
+      <p class="sec-01b__imagine-price">
+        約 <span class="sec-01b__imagine-num">100</span> 円。
+      </p>
+
+      <img src="images/cost-imagine-konbini.webp"
+           alt="コンビニで500mlのペットボトルの水を1本買う日常の一場面"
+           class="sec-01b__imagine-photo"
+           width="1080" height="720">
+
+      <div class="sec-01b__imagine-fact">
+        <p class="sec-01b__imagine-fact-label">でも、</p>
+        <p class="sec-01b__imagine-fact-text">
+          人が1日に必要な水は<br>
+          <b>約2リットル</b>＝<b>500ml × 4本</b>
+        </p>
+      </div>
+
+      <p class="sec-01b__imagine-lead">
+        「これくらい」と思っていた、その1本。<br>
+        毎日だと？ 家族だと？ 1年だと？
+      </p>
+      <span class="sec-01b__imagine-arrow">▾</span>
+    </div>
+
+    <h2 class="sec-01b__title">その水、<em>年間いくら</em>？</h2>
+    <p class="sec-01b__subtitle">毎日のことだから、差は驚くほど大きい。</p>
+
+    <div class="sec-01b__compare">
+      <!-- コンビニ -->
+      <div class="sec-01b__row sec-01b__row--konbini">
+        <span class="sec-01b__row-badge sec-01b__row-badge--high">高い…</span>
+        <span class="sec-01b__row-label">コンビニのお水</span>
+        <img src="images/cost-digest-konbini.webp"
+             alt="コンビニのペットボトル水"
+             class="sec-01b__row-photo"
+             width="600" height="600">
+        <p class="sec-01b__row-mineral">ミネラル <b>約4〜6種類</b></p>
+        <p class="sec-01b__row-price">
+          <span class="sec-01b__row-price-num">48,000</span><span class="sec-01b__row-price-yen">円</span>
+          <span class="sec-01b__row-price-unit">家族4人・1ヶ月（240L）</span>
+        </p>
+      </div>
+
+      <div class="sec-01b__vs"><span>VS</span></div>
+
+      <!-- ECO -->
+      <div class="sec-01b__row sec-01b__row--eco">
+        <span class="sec-01b__row-badge sec-01b__row-badge--low">こんなに安い！</span>
+        <span class="sec-01b__row-label">CLUB ECO WATER</span>
+        <img src="images/cost-digest-eco.webp"
+             alt="CLUB ECO WATER サーバー"
+             class="sec-01b__row-photo"
+             width="600" height="600">
+        <p class="sec-01b__row-mineral">ミネラル <b>30種類以上</b></p>
+        <p class="sec-01b__row-price">
+          <span class="sec-01b__row-price-num">7,500</span><span class="sec-01b__row-price-yen">円</span>
+          <span class="sec-01b__row-price-unit">同条件（300Lつくれる）</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="sec-01b__savings">
+      <p class="sec-01b__savings-label">＼ つまり1ヶ月で ／</p>
+      <p class="sec-01b__savings-num">40,500<small>円</small> ダウン</p>
+      <p class="sec-01b__savings-sub">年間にすると 約 486,000円 の差</p>
+    </div>
+
+    <!-- 選べる3プラン -->
+    <div class="sec-01b__plans">
+      <p class="sec-01b__plans-eyebrow">— SELECT PLAN —</p>
+      <h3 class="sec-01b__plans-title">ご家庭に合わせて<br>選べる<em>3つ</em>のプラン</h3>
+      <p class="sec-01b__plans-sub">人数や使用量に合わせて、最適なプランを。</p>
+
+      <div class="sec-01b__plans-grid">
+        <!-- ライト -->
+        <div class="sec-01b__plan-card">
+          <span class="sec-01b__plan-label"></span>
+          <p class="sec-01b__plan-capacity">約<b>150</b>L/月</p>
+          <p class="sec-01b__plan-price"><span class="sec-01b__plan-price-num">3,800</span><span class="sec-01b__plan-price-yen">円</span><span class="sec-01b__plan-price-unit">/月</span></p>
+          <p class="sec-01b__plan-per">1Lあたり 約<b>25</b>円</p>
+          <p class="sec-01b__plan-who">1〜2人暮らし向け</p>
+        </div>
+        <!-- スタンダード -->
+        <div class="sec-01b__plan-card sec-01b__plan-card--recommend">
+          <span class="sec-01b__plan-badge">人気</span>
+          <span class="sec-01b__plan-label">スタンダード</span>
+          <p class="sec-01b__plan-capacity">約<b>300</b>L/月</p>
+          <p class="sec-01b__plan-price"><span class="sec-01b__plan-price-num">7,500</span><span class="sec-01b__plan-price-yen">円</span><span class="sec-01b__plan-price-unit">/月</span></p>
+          <p class="sec-01b__plan-per">1Lあたり 約<b>25</b>円</p>
+          <p class="sec-01b__plan-who">3〜4人家族向け</p>
+        </div>
+        <!-- ファミリー -->
+        <div class="sec-01b__plan-card sec-01b__plan-card--family">
+          <span class="sec-01b__plan-badge sec-01b__plan-badge--best">最安</span>
+          <span class="sec-01b__plan-label">ファミリー</span>
+          <p class="sec-01b__plan-capacity">約<b>500</b>L/月</p>
+          <p class="sec-01b__plan-price"><span class="sec-01b__plan-price-num">9,500</span><span class="sec-01b__plan-price-yen">円</span><span class="sec-01b__plan-price-unit">/月</span></p>
+          <p class="sec-01b__plan-per">1Lあたり 約<b class="sec-01b__plan-per--highlight">19</b>円</p>
+          <p class="sec-01b__plan-who">大家族・料理にも使う方</p>
+        </div>
+      </div>
+
+      <p class="sec-01b__plans-note">※利用状況により変動します</p>
+      <p class="sec-01b__plans-appeal">たっぷり使うほど、1Lあたりがおトクに。<br>飲み水だけでなく、<b>料理にも毎日使えます。</b></p>
+    </div>
+
+    <div class="sec-01b__teaser">
+      <span class="sec-01b__teaser-badge">さらに</span>
+      <p class="sec-01b__teaser-text">
+        今なら<b>常温サーバーが無料</b>に。<br>
+        くわしい特典は、この先で。
+      </p>
+    </div>
+
+    <a href="#cost-detail" class="sec-01b__cta">
+      <span class="sec-01b__cta-text">詳細を見る</span>
+      <span class="sec-01b__cta-arrow">▼</span>
+    </a>
+  </div>
+      <!-- インスタDM誘導：プラン下 -->
+    <div class="ig-dm-inline ig-dm-inline--light">
+      <p class="ig-dm-inline__or ig-dm-inline__or--light">プランの選び方、迷ったら</p>
+      <a href="https://www.instagram.com/design.ur_lifestyle?igsh=OTByeXMyMjhvMXho&utm_source=qr"
+         target="_blank" rel="noopener noreferrer" class="ig-dm-inline__btn ig-dm-inline__btn--light">
+        <svg class="ig-dm-inline__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        DMでお気軽にご相談ください
+      </a>
+    </div>
+</section>
+
+
+<!-- ========================================
+     セクション 02 ：共感
+======================================== -->
+<section class="sec-02 reveal">
+  <div class="wave-divider wave-divider--top wave-divider--from-gold"></div>
+
+  <div class="sec-02__inner">
+    <p class="eyebrow">— CONCERN —</p>
+    <h2 class="sec-02__title">「健康のために」</h2>
+    <p class="sec-02__sub">そう思って選んでいた<br>はずなのに…</p>
+
+    <img src="images/02_concern-photo.webp"
+         alt="朝の窓辺で水のグラスを手にする女性"
+         class="sec-02__photo reveal"
+         width="1080" height="1350">
+
+    <ul class="checklist sec-02__checklist">
+      <li>水道水に不安がある</li>
+      <li>PFASって最近よく聞く</li>
+      <li>子供や家族に安心なものを選びたい</li>
+      <li>ミネラル不足が気になる</li>
+      <li>健康や美容に気を使っている</li>
+      <li>でも何を選べばいいか分からない…</li>
+    </ul>
+
+    <p class="sec-02__closing"><span>そんな方へ。</span></p>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 03 ：PFAS 問題提起（ネイビー背景）
+======================================== -->
+<section class="sec-03 reveal">
+  <div class="wave-divider wave-divider--top wave-divider--down-cream"></div>
+
+  <div class="sec-03__inner">
+    <p class="eyebrow eyebrow--gold">— GLOBAL ISSUE —</p>
+    <p class="sec-03__lead">今、世界中で<br>問題視されている</p>
+    <h2 class="sec-03__title">「水」の問題。</h2>
+
+    <img src="images/03_pfas-visual.webp"
+         alt="水と化学物質の象徴的ビジュアル"
+         class="sec-03__photo reveal"
+         width="1080" height="1080">
+
+    <p class="sec-03__body">
+      PFAS（有機フッ素化合物）は、
+    </p>
+    <p class="sec-03__keyword">"永遠の化学物質"</p>
+    <p class="sec-03__body">
+      とも呼ばれ、<br>世界的に規制が進んでいます。
+    </p>
+
+    <div class="sec-03__quote">
+      さらに現代では、農薬・食品添加物・環境汚染など、私たちは知らないうちに様々な負担を身体に取り込んでいます。
+    </div>
+
+    <p class="sec-03__close-lead">だからこそ今、</p>
+    <p class="sec-03__close-keyword">"何を身体に入れるか"</p>
+    <p class="sec-03__close-sub">を意識する人が増えています。</p>
+  </div>
+
+  <div class="wave-divider wave-divider--bottom wave-divider--up-cream"></div>
+</section>
+
+
+<!-- ========================================
+     セクション 04 ：現代人ミネラル不足の背景
+======================================== -->
+<section class="sec-04 reveal">
+  <div class="sec-04__inner">
+    <p class="eyebrow">— TODAY'S LIFE —</p>
+    <p class="sec-04__lead">しかし今、現代人は</p>
+    <h2 class="sec-04__title">
+      <span class="marker">「ミネラル不足」</span>
+    </h2>
+    <p class="sec-04__lead">と言われています。</p>
+
+    <img src="images/04_modern-life.webp"
+         alt="現代の食卓と農業のイメージ"
+         class="sec-04__photo reveal"
+         width="1080" height="720">
+
+    <p class="sec-04__reason-title">理由は、現代の食生活の変化。</p>
+    <p class="sec-04__body">
+      加工食品・外食・偏った食事に加え、農薬や化学肥料の影響により、昔に比べて野菜自体の栄養価も低下していると言われています。
+    </p>
+
+    <div class="lost-card">
+      <p class="lost-card__eyebrow">さらに、こんなことでも</p>
+      <p class="lost-card__title">ミネラルは失われていく</p>
+      <ul class="lost-card__grid">
+        <li><span class="lost-card__icon">💧</span><span>汗</span></li>
+        <li><span class="lost-card__icon">🌀</span><span>ストレス</span></li>
+        <li><span class="lost-card__icon">🍷</span><span>アルコール</span></li>
+        <li><span class="lost-card__icon">☕</span><span>カフェイン</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 05 ：ミネラルとは？
+======================================== -->
+<section class="sec-05 reveal">
+  <div class="wave-divider wave-divider--top wave-divider--down-sky"></div>
+
+  <div class="sec-05__inner">
+    <p class="eyebrow">— ABOUT MINERAL —</p>
+    <h2 class="sec-05__title">ミネラルとは？</h2>
+    <p class="sec-05__sub">身体を正常に動かすために必要な<br><strong>「微量栄養素」</strong></p>
+
+    <img src="images/05a_mineral-elements.webp"
+         alt="代表的なミネラル：カルシウム・マグネシウム・鉄・亜鉛・カリウム"
+         class="sec-05__photo reveal"
+         width="1080" height="1080">
+
+    <p class="sec-05__body">
+      骨・血液・筋肉・神経・ホルモンなど、<br>
+      身体のさまざまな働きを支える<br>
+      重要な役割があります。
+    </p>
+
+    <div class="mineral-list">
+      <p class="mineral-list__title">代表的なミネラル</p>
+      <ul class="mineral-list__items">
+        <li><span class="mineral-list__symbol">Ca</span><span class="mineral-list__name">カルシウム</span></li>
+        <li><span class="mineral-list__symbol">Mg</span><span class="mineral-list__name">マグネシウム</span></li>
+        <li><span class="mineral-list__symbol">Fe</span><span class="mineral-list__name">鉄</span></li>
+        <li><span class="mineral-list__symbol">Zn</span><span class="mineral-list__name">亜鉛</span></li>
+        <li><span class="mineral-list__symbol">K</span><span class="mineral-list__name">カリウム</span></li>
+      </ul>
+    </div>
+
+    <img src="images/05b_minerals-food.webp"
+         alt="ミネラルを含む食材の数々"
+         class="sec-05__photo reveal"
+         width="1080" height="720">
+
+    <div class="sec-05__highlight">
+      <p>実はミネラルは、<br><strong>身体の中で作ることができません。</strong></p>
+      <p class="sec-05__highlight-sub">毎日の食事や水から<br>継続的に摂取する必要があります。</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 06 ：不足時の症状
+======================================== -->
+<section class="sec-06 reveal">
+  <div class="sec-06__inner">
+    <p class="eyebrow">— SYMPTOMS —</p>
+    <h2 class="sec-06__title">ミネラル不足によって<br>起こる可能性があること</h2>
+
+    <img src="images/06_symptom-woman.webp"
+         alt="体調不良を感じる女性"
+         class="sec-06__photo reveal"
+         width="1080" height="1350">
+
+    <ul class="symptom-grid">
+      <li>疲れやすい</li>
+      <li>イライラする</li>
+      <li>むくみやすい</li>
+      <li>肌荒れ</li>
+      <li>便秘</li>
+      <li>集中力低下</li>
+      <li>冷え</li>
+      <li>睡眠の質の低下</li>
+    </ul>
+
+    <p class="sec-06__closing">
+      など、現代人が感じやすい不調にも<br>
+      関わっていると言われています。
+    </p>
+  </div>
+
+  <div class="wave-divider wave-divider--bottom wave-divider--up-sky"></div>
+</section>
+
+
+<!-- ========================================
+     セクション 07 ：バランスの重要性
+======================================== -->
+<section class="sec-07 reveal">
+  <div class="sec-07__inner">
+    <p class="eyebrow eyebrow--gold">— BALANCE —</p>
+    <p class="sec-07__lead">大切なのは</p>
+    <h2 class="sec-07__title">「バランスよく<br>摂ること」</h2>
+
+    <img src="images/07_balance.webp"
+         alt="ミネラルのバランスを表す視覚"
+         class="sec-07__photo reveal"
+         width="1080" height="720">
+
+    <p class="sec-07__body">
+      ミネラルは、1種類だけを大量に摂ればいいわけではありません。<br><br>
+      それぞれが互いに支え合いながら働いているため、
+    </p>
+    <p class="sec-07__keyword">"バランス"</p>
+    <p class="sec-07__body">がとても大切です。</p>
+
+    <div class="sec-07__bridge">
+      <p>だからこそ今、</p>
+      <p class="sec-07__bridge-strong">
+        毎日使う「水」から<br>
+        ミネラルを取り入れる
+      </p>
+      <p>という考え方が注目されています。</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 08 ：商品紹介（CLUB ECO WATER）
+======================================== -->
+<section class="sec-08 reveal" id="product">
+  <div class="wave-divider wave-divider--top wave-divider--down-cream"></div>
+
+  <div class="sec-08__inner">
+    <p class="eyebrow eyebrow--gold">— PRODUCT —</p>
+    <h2 class="sec-08__title">CLUB ECO WATER<br>とは？</h2>
+    <p class="sec-08__sub">
+      <span class="sec-08__sub-keyword">"浄化"</span>と<span class="sec-08__sub-keyword">"ミネラル補給"</span>を<br>
+      同時に考えた<br>
+      ウォーターシステム。
+    </p>
+
+    <img src="images/08a_product-hero.webp"
+         alt="CLUB ECO WATER 常温サーバー"
+         class="sec-08__photo-main reveal"
+         width="1080" height="1350">
+
+    <div class="sec-08__lead-card">
+      <p>
+        30種類以上のミネラルを含む<br>
+        <strong>「ライフエッセンス」</strong>を使用し、<br><br>
+        ご自宅の水道水から<br>
+        <strong>ミネラルバランスウォーター</strong>を<br>
+        造ることができます。
+      </p>
+    </div>
+
+    <img src="images/08b_life-essence.webp"
+         alt="ライフエッセンス600ml"
+         class="sec-08__photo-essence reveal"
+         width="800" height="1200">
+
+    <div class="sec-08__manifest">
+      <p class="sec-08__manifest-lead">毎日の水を、</p>
+      <p class="sec-08__manifest-title">「身体に入れるもの」<br>として見直す。</p>
+      <p class="sec-08__manifest-closing">家族全員で、<br>無理なく続けられる。<br>それが、CLUB ECO WATERです。</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 09 ：毎日の用途
+======================================== -->
+<section class="sec-09 reveal">
+  <div class="sec-09__inner">
+    <p class="eyebrow">— DAILY USE —</p>
+    <h2 class="sec-09__title">飲み水だけでは、<br>ありません。</h2>
+    <p class="sec-09__sub">毎日使う"水"だからこそ。</p>
+
+    <ul class="use-grid">
+      <li class="use-grid__item reveal">
+        <img src="images/09a_use-rice.webp"
+             alt="お米を炊く"
+             width="800" height="800">
+        <span>お米を炊く</span>
+      </li>
+      <li class="use-grid__item reveal">
+        <img src="images/09b_use-cooking.webp"
+             alt="毎日の料理に"
+             width="800" height="800">
+        <span>毎日の料理に</span>
+      </li>
+      <li class="use-grid__item reveal">
+        <img src="images/09c_use-baby.webp"
+             alt="赤ちゃんのミルクに"
+             width="800" height="800">
+        <span>赤ちゃんのミルク</span>
+      </li>
+      <li class="use-grid__item reveal">
+        <img src="images/09d_use-pet.webp"
+             alt="ペットのお水"
+             width="800" height="800">
+        <span>ペットのお水</span>
+      </li>
+      <li class="use-grid__item use-grid__item--spray reveal">
+        <img src="images/09e_use-spray.webp"
+             alt="万能機能水で除菌スプレーを作る"
+             width="800" height="800">
+        <span>除菌スプレー</span>
+      </li>
+    </ul>
+
+    <div class="sec-09__spray-note">
+      <p class="sec-09__spray-note-title">万能機能水もつくれる</p>
+      <p class="sec-09__spray-note-body">
+        ライフエッセンスを水で薄めるだけで、<br>
+        <b>除菌・消臭に使える万能機能水</b>が完成。<br>
+        キッチン・テーブル・お子様のおもちゃにも。
+      </p>
+    </div>
+
+    <ul class="use-extra">
+      <li>☕ コーヒー・お茶</li>
+      <li>🥬 お野菜を洗う</li>
+      <li>💧 美容・スキンケア</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 10 ：電源不要・災害対策
+======================================== -->
+<section class="sec-10 reveal">
+  <div class="wave-divider wave-divider--top wave-divider--down-cream"></div>
+
+  <div class="sec-10__inner">
+    <p class="eyebrow eyebrow--gold">— NO POWER NEEDED —</p>
+    <h2 class="sec-10__title">電源、不要。</h2>
+
+    <ul class="feature-list">
+      <li><span>✓</span>コンセント不要</li>
+      <li><span>✓</span>電気代不要</li>
+      <li><span>✓</span>持ち運び可能</li>
+      <li><span>✓</span>災害時にも安心</li>
+    </ul>
+
+    <img src="images/10_disaster.webp"
+         alt="災害時にも安心して使えるサーバー"
+         class="sec-10__photo reveal"
+         width="1080" height="720">
+
+    <div class="sec-10__how">
+      <p class="sec-10__how-title">必要なのは、水道水だけ。</p>
+      <p class="sec-10__how-body">
+        上から注ぐと、<br>
+        ポタポタと自然にろ過され、<br>
+        <strong>ミネラルバランスウォーター</strong>が完成します。
+      </p>
+    </div>
+  </div>
+
+  <div class="wave-divider wave-divider--bottom wave-divider--up-cream"></div>
+</section>
+
+
+<!-- ========================================
+     セクション 11 ：PFAS 90%以上低減
+======================================== -->
+<section class="sec-11 reveal">
+  <div class="sec-11__inner">
+    <p class="eyebrow">— EVIDENCE —</p>
+    <h2 class="sec-11__title">
+      <span class="big-number">90<small>%</small></span>
+      <span class="big-text">以上低減</span>
+    </h2>
+    <p class="sec-11__lead">PFAS・PFOA</p>
+
+    <img src="images/11_pfas-comparison.webp"
+         alt="一般的な浄水器とCLUB ECO WATERの比較"
+         class="sec-11__photo reveal"
+         width="1080" height="800">
+
+    <p class="sec-11__body">
+      一般的な浄水器では難しいとされる<br>
+      <strong>PFOS・PFOA</strong>にも対応。<br><br>
+      さらに、30種類以上のミネラルを含む<br>
+      バランスウォーターを<br>
+      日常に取り入れることができます。
+    </p>
+
+    <p class="sec-11__note">※第三者機関データあり</p>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 12 ：お客様の声
+======================================== -->
+<section class="sec-12 reveal">
+  <div class="wave-divider wave-divider--top wave-divider--down-sky"></div>
+
+  <div class="sec-12__inner">
+    <p class="eyebrow eyebrow--gold">— VOICE —</p>
+    <h2 class="sec-12__title">「水が変わると、<br>暮らしが変わる。」</h2>
+
+    <img src="images/12_voice-collage.webp"
+         alt="ご利用いただいているお客様"
+         class="sec-12__photo reveal"
+         width="1080" height="1080">
+
+    <p class="sec-12__intro">実際にご利用いただいている方からも、<br>多くのお声をいただいています。</p>
+
+    <ul class="voice-list">
+      <li>
+        <span class="voice-list__check">✓</span>
+        <span>水を買わなくなった</span>
+      </li>
+      <li>
+        <span class="voice-list__check">✓</span>
+        <span>お料理が美味しくなった</span>
+      </li>
+      <li>
+        <span class="voice-list__check">✓</span>
+        <span>家族みんなで飲める</span>
+      </li>
+      <li>
+        <span class="voice-list__check">✓</span>
+        <span>ペットの毛並みが変わった</span>
+      </li>
+      <li>
+        <span class="voice-list__check">✓</span>
+        <span>お米が美味しい</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- インスタDM誘導 ① お客様の声の後 -->
+<div class="ig-dm-banner reveal">
+  <p class="ig-dm-banner__text">気になること、なんでもお気軽に。</p>
+  <a href="https://www.instagram.com/design.ur_lifestyle?igsh=OTByeXMyMjhvMXho&utm_source=qr"
+     target="_blank" rel="noopener noreferrer" class="ig-dm-banner__btn">
+    <svg class="ig-dm-banner__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+    InstagramでDMする
+  </a>
+</div>
+
+
+<!-- ========================================
+     セクション 13 ：こんな方に選ばれています
+======================================== -->
+<section class="sec-13 reveal">
+  <div class="sec-13__inner">
+    <p class="eyebrow">— RECOMMENDED —</p>
+    <h2 class="sec-13__title">こんな方に<br>選ばれています</h2>
+
+    <img src="images/13_target-lifestyle.webp"
+         alt="ご家族の健康を考える暮らし"
+         class="sec-13__photo reveal"
+         width="1080" height="720">
+
+    <ul class="target-list">
+      <li>家族の健康を守りたい</li>
+      <li>小さなお子様がいる</li>
+      <li>水にこだわりたい</li>
+      <li>健康・美容意識が高い</li>
+      <li>ミネラル不足が気になる</li>
+      <li>災害対策もしたい</li>
+      <li>毎日使うものを見直したい</li>
+    </ul>
+  </div>
+
+  <div class="wave-divider wave-divider--bottom wave-divider--up-sky"></div>
+</section>
+
+
+<!-- ========================================
+     セクション 13b ：コスト比較【詳細版】
+     ※セクション14（オファー）の直前・計算根拠で畳み掛け
+     ※数字を変える場合：下の各 value を編集するだけ
+======================================== -->
+<section class="sec-13b sec-13b--image reveal" id="cost-detail">
+  <div class="sec-13b__inner">
+    <img src="images/cost-detail-full.webp"
+         alt="毎日使うお水、こんなに差が出ます。コンビニのペットボトル水なら家族4人で月48,000円、ECOウォーターサーバーなら月7,500円。年間の節約額は約486,000円。"
+         class="sec-13b__image"
+         width="1080" height="2000">
+         
+        <img src="images/cost-detail-2.webp"
+         alt="選べる3つのプラン：ライト3,800円、スタンダード7,500円、ファミリー9,500円"
+         class="sec-13b__image"
+         width="1122" height="1402">
+
+    <a href="https://potapotaclub.jp/newentry/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="sec-13b__cta">
+      <span class="sec-13b__cta-text">お申込はこちら</span>
+      <span class="sec-13b__cta-arrow">→</span>
+    </a>
+
+    <p class="sec-13b__cta-note">
+      <b>申し込みID 383508</b> ／ 紹介者 <b>新保明子</b>
+    </p>
+
+    <a href="#cost-digest" class="sec-13b__back">
+      <span class="sec-13b__back-arrow">▲</span>
+      <span class="sec-13b__back-text">最初の比較に戻る</span>
+    </a>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 14 ：オファー（常温サーバー無料）
+======================================== -->
+<section class="sec-14 reveal" id="offer">
+  <div class="sec-14__inner">
+    <p class="eyebrow eyebrow--gold">— SPECIAL OFFER —</p>
+    <p class="sec-14__lead">今なら</p>
+    <h2 class="sec-14__title">常温サーバー<br>無料提供中。</h2>
+
+    <img src="images/14_offer-server.webp"
+         alt="無料でご提供する常温サーバー"
+         class="sec-14__photo reveal"
+         width="1080" height="1080">
+
+    <div class="sec-14__price">
+      <p class="sec-14__price-label">通常価格</p>
+      <p class="sec-14__price-old">27,400<small>円（税込）</small></p>
+      <div class="sec-14__price-arrow">▼</div>
+      <p class="sec-14__price-new"><span class="zero">0</span><small>円</small></p>
+      <p class="sec-14__price-note">当サイトからのお申し込みで</p>
+    </div>
+
+    <p class="sec-14__body">
+      通常価格27,400円（税込）の<br>
+      常温サーバーを<br>
+      <strong>無料でご提供</strong>しています。
+    </p>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 15 ：クロージング
+======================================== -->
+<section class="sec-15 reveal" id="contact">
+  <div class="wave-divider wave-divider--top wave-divider--down-cream"></div>
+
+  <div class="sec-15__inner">
+    <p class="eyebrow">— CLOSING —</p>
+    <h2 class="sec-15__title">
+      水の選択で、<br>
+      <span class="sec-15__title-strong">未来は変わる。</span>
+    </h2>
+
+    <img src="images/15_closing-water.webp"
+         alt="グラスに注がれる清らかな水"
+         class="sec-15__photo reveal"
+         width="1080" height="1080">
+
+    <div class="sec-15__message">
+      <p>毎日飲む水は、<br>毎日の身体をつくるもの。</p>
+      <p>だからこそ、</p>
+      <p class="sec-15__keyword">"何を選ぶか"</p>
+      <p>が大切です。</p>
+    </div>
+
+    <p class="sec-15__invite">
+      まずはお気軽に<br>
+      体験・お問い合わせください。
+    </p>
+
+    <!-- 紹介者カード（豪華版・CTA直前で「新保明子」を強く印象付ける） -->
+    <div class="sec-15__referral">
+      <div class="sec-15__referral-frame">
+        <p class="sec-15__referral-label">
+          <span class="sec-15__referral-line"></span>
+          ご 紹 介 者
+          <span class="sec-15__referral-line"></span>
+        </p>
+
+        <button type="button"
+                class="sec-15__referral-name"
+                id="referralCodeBtn"
+                data-code="新保明子"
+                aria-label="紹介者名「新保明子」をコピー">
+          <span class="sec-15__referral-name-text">新保明子</span>
+          <span class="sec-15__referral-copy" aria-hidden="true">📋</span>
+        </button>
+
+        <div class="sec-15__referral-id">
+          <span class="sec-15__referral-id-label">申込ID</span>
+          <span class="sec-15__referral-id-value">383508</span>
+        </div>
+
+        <p class="sec-15__referral-instruction">
+          お申し込み時、紹介者欄に<br>
+          <strong>「新保明子」</strong> と<br>
+          申込IDを必ずご入力ください
+        </p>
+
+        <p class="sec-15__referral-warning">
+          ⚠ ご入力がないと、<br>
+          特典が適用されません
+        </p>
+      </div>
+    </div>
+
+    <a href="https://potapotaclub.jp/newentry/" target="_blank" rel="noopener noreferrer" class="cta-button">
+      <span class="cta-button__text">お申込はこちら</span>
+      <span class="cta-button__arrow">→</span>
+    </a>
+
+    <!-- インスタDM誘導 ② クロージングCTAの下 -->
+    <div class="ig-dm-inline">
+      <p class="ig-dm-inline__or">まずは相談だけでもOK</p>
+      <a href="https://www.instagram.com/design.ur_lifestyle?igsh=OTByeXMyMjhvMXho&utm_source=qr"
+         target="_blank" rel="noopener noreferrer" class="ig-dm-inline__btn">
+        <svg class="ig-dm-inline__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+        DMでお気軽にご質問ください
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========================================
+     セクション 16 ：プロフィール
+======================================== -->
+<section class="sec-16 reveal">
+  <div class="wave-divider wave-divider--up-cream"></div>
+
+  <div class="sec-16__inner">
+    <p class="eyebrow eyebrow--gold">— PROFILE —</p>
+    <h2 class="sec-16__title">あなたに、<br>お届けする人。</h2>
+
+    <div class="profile-card reveal">
+      <div class="profile-card__photo-wrap">
+        <img src="images/16_profile-akiko.webp"
+             alt="新保明子"
+             class="profile-card__photo"
+             width="800" height="1000">
+      </div>
+
+      <p class="profile-card__credential">pmc代理店　No.13</p>
+      <h3 class="profile-card__name">新保　明子</h3>
+
+      <div class="profile-card__divider"></div>
+
+      <p class="profile-card__message">
+        足す前に、減らす。<br><br>
+        たくさんの方の健康サポートを続ける中で、<br>
+        私が気づいたのは、<br>
+        「良いものを足すこと」よりも<br>
+        「体の負担を減らすこと」の大切さでした。<br><br>
+        家族の健康と、<br>
+        地球にやさしい暮らしをお届けします。
+      </p>
+
+      <p class="profile-card__signature">— Akiko</p>
+    </div>
+  </div>
+</section>
+
+<!-- インスタDM誘導 ③ プロフィール後 -->
+<div class="ig-dm-banner ig-dm-banner--dark reveal">
+  <p class="ig-dm-banner__text">新保明子に直接聞いてみる</p>
+  <a href="https://www.instagram.com/design.ur_lifestyle?igsh=OTByeXMyMjhvMXho&utm_source=qr"
+     target="_blank" rel="noopener noreferrer" class="ig-dm-banner__btn">
+    <svg class="ig-dm-banner__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+    InstagramでDMする
+  </a>
+</div>
+
+</main>
+
+
+<!-- ========================================
+     フッター
+======================================== -->
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__brand">CLUB ECO WATER</p>
+    <p class="site-footer__agent">pmc代理店　no.13<br>新保明子</p>
+    <p class="site-footer__copy">© CLUB ECO WATER</p>
+  </div>
+</footer>
+
+<!-- ========================================
+     フローティングバー（申込ID＋紹介者＋CTA統合）
+     ※薄型1本・スマホ画面を圧迫しない
+======================================== -->
+<a href="https://potapotaclub.jp/newentry/"
+   class="floating-bar"
+   target="_blank"
+   rel="noopener noreferrer">
+  <span class="floating-bar__info">
+    <span class="floating-bar__info-line">申し込みID&nbsp;&nbsp;<b>383508</b></span>
+    <span class="floating-bar__info-line">紹介者&nbsp;&nbsp;<b>新保明子</b></span>
+  </span>
+  <span class="floating-bar__divider"></span>
+  <span class="floating-bar__cta-text">お申し込み</span>
+  <span class="floating-bar__arrow">→</span>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>

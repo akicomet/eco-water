@@ -1,0 +1,689 @@
+/* =========================================================
+   02_common.css
+   役割：ヘッダー、フッター、波区切り、CTAボタン、
+        チェックリスト等の共通パーツ
+   ========================================================= */
+
+
+/* ============================================
+   ヘッダー
+============================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 0.5px solid rgba(30, 58, 107, 0.12);
+}
+
+.site-header__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-header__logo {
+  font-family: var(--f-serif);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--c-navy);
+}
+
+.site-header__cta {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--c-cream);
+  background: var(--c-navy);
+  padding: 8px 16px;
+  border-radius: 999px;
+  transition: var(--t-fast);
+}
+
+.site-header__cta:hover {
+  background: var(--c-navy-deep);
+  transform: translateY(-1px);
+}
+
+
+/* ============================================
+   フッター
+============================================ */
+.site-footer {
+  background: var(--c-navy);
+  color: var(--c-cream);
+  margin-top: 0;
+}
+
+.site-footer__inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 48px 24px 36px;
+  text-align: center;
+}
+
+.site-footer__brand {
+  font-family: var(--f-serif);
+  font-size: 16px;
+  letter-spacing: 0.15em;
+  margin-bottom: 24px;
+  color: var(--c-gold-light);
+}
+
+.site-footer__agent {
+  font-size: 12px;
+  line-height: 2;
+  color: var(--c-cream);
+  padding-bottom: 24px;
+  border-bottom: 0.5px solid rgba(245, 232, 220, 0.2);
+  margin-bottom: 24px;
+}
+
+.site-footer__copy {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: rgba(245, 232, 220, 0.5);
+}
+
+
+/* ============================================
+   波の区切り（セクション間のトランジション）
+   ※SVGデータURL方式で確実に動作
+============================================ */
+.wave-divider {
+  width: 100%;
+  height: 28px;
+  position: relative;
+  line-height: 0;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* クリーム背景に薄いブルーバブル装飾（同色セクション内） */
+.wave-divider--top {
+  background-color: var(--c-cream);
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><circle cx='15' cy='7' r='3' fill='%23A0CDE5' opacity='0.25'/><circle cx='45' cy='7' r='3.5' fill='%23A0CDE5' opacity='0.25'/><circle cx='75' cy='7' r='3' fill='%23A0CDE5' opacity='0.25'/></svg>");
+}
+
+/* ネイビーセクションの上端：クリームから降りる波 */
+.wave-divider--down-cream {
+  background-color: var(--c-navy);
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><path d='M0,0 L100,0 L100,7 Q75,14 50,7 T0,7 Z' fill='%23F5E8DC'/></svg>");
+}
+
+/* ネイビーセクションの下端：クリームへ昇る波 */
+.wave-divider--up-cream {
+  background-color: var(--c-navy);
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><path d='M0,14 L100,14 L100,7 Q75,0 50,7 T0,7 Z' fill='%23F5E8DC'/></svg>");
+}
+
+/* sec-02 上端：ゴールド(sec-01b)からクリームへ繋ぐ波
+   ※sec-01b の下端とこの波が一体化して滑らかに繋がる */
+.wave-divider--from-gold {
+  background-color: #F5E4C0;
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><path d='M0,0 L100,0 L100,7 Q75,14 50,7 T0,7 Z' fill='%23F5E8DC'/></svg>");
+}
+
+/* スカイブルーセクションの上端：クリームから降りる波 */
+.wave-divider--down-sky {
+  background-color: var(--c-cream);
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><path d='M0,14 L100,14 L100,7 Q75,0 50,7 T0,7 Z' fill='%23E8F2F6'/></svg>");
+}
+
+/* スカイブルーセクションの下端：クリームへ昇る波 */
+.wave-divider--up-sky {
+  background-color: var(--c-cream);
+  background-image: url("data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 14' preserveAspectRatio='none'><path d='M0,0 L100,0 L100,7 Q75,14 50,7 T0,7 Z' fill='%23E8F2F6'/></svg>");
+}
+
+
+/* ============================================
+   チェックリスト（共通）
+============================================ */
+.checklist {
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  margin: 0 auto;
+  max-width: 360px;
+}
+
+.checklist li {
+  font-size: 13px;
+  color: var(--c-navy);
+  padding: 10px 0 10px 28px;
+  position: relative;
+  border-bottom: 0.5px dashed rgba(30, 58, 107, 0.18);
+  letter-spacing: 0.04em;
+}
+
+.checklist li:last-child { border-bottom: none; }
+
+.checklist li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--c-sky-deep);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+
+/* ============================================
+   CTAボタン
+============================================ */
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--c-navy);
+  color: var(--c-cream);
+  font-family: var(--f-sans);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 18px 32px;
+  border-radius: 999px;
+  min-width: 260px;
+  box-shadow: var(--shadow-soft);
+  transition: var(--t-base);
+  position: relative;
+  overflow: hidden;
+  animation: ctaPulse 4s ease-in-out infinite;
+}
+
+.cta-button:hover {
+  background: var(--c-navy-deep);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 36px rgba(30, 58, 107, 0.18);
+}
+
+.cta-button__arrow {
+  font-size: 16px;
+  transition: transform var(--t-fast);
+}
+
+.cta-button:hover .cta-button__arrow { transform: translateX(4px); }
+
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: var(--shadow-soft); }
+  50%      { box-shadow: 0 10px 36px rgba(30, 58, 107, 0.16); }
+}
+
+
+/* ============================================
+   スクロール・リビール（フェードイン）
+============================================ */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--t-slow), transform var(--t-slow);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 画像はもう少しゆっくり */
+img.reveal {
+  transition: opacity 1s ease, transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+/* ============================================
+   浮遊アニメーション（画像用）
+============================================ */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+.float { animation: float 4s ease-in-out infinite; }
+
+
+/* ============================================
+   セクション共通の左右パディング
+============================================ */
+.sec-02__inner,
+.sec-03__inner,
+.sec-04__inner,
+.sec-05__inner,
+.sec-06__inner,
+.sec-07__inner,
+.sec-08__inner,
+.sec-09__inner,
+.sec-10__inner,
+.sec-11__inner,
+.sec-12__inner,
+.sec-13__inner,
+.sec-14__inner,
+.sec-15__inner {
+  padding: var(--pad-y) var(--pad-x);
+}
+
+
+/* ============================================
+   フローティングバー（CTA＋小さなID表示）
+   1本完結・画面を圧迫しない薄型仕様
+============================================ */
+.floating-bar {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 24px);
+  max-width: 440px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 22px;
+  background: var(--c-navy);
+  color: var(--c-cream);
+  font-family: var(--f-sans);
+  border-radius: 999px;
+  z-index: 99;
+  text-decoration: none;
+  box-shadow:
+    0 8px 24px rgba(30, 58, 107, 0.25),
+    0 0 0 2px rgba(200, 165, 107, 0.4);
+  transition: var(--t-base);
+  animation: floatingBarPulse 4s ease-in-out infinite;
+}
+
+@keyframes floatingBarPulse {
+  0%, 100% {
+    box-shadow:
+      0 8px 24px rgba(30, 58, 107, 0.25),
+      0 0 0 2px rgba(200, 165, 107, 0.4);
+  }
+  50% {
+    box-shadow:
+      0 10px 30px rgba(30, 58, 107, 0.35),
+      0 0 0 3px rgba(200, 165, 107, 0.7);
+  }
+}
+
+.floating-bar:hover {
+  background: var(--c-navy-deep);
+  transform: translateX(-50%) translateY(-2px);
+}
+
+/* 左：申込ID＋紹介者を2行で小さく表示
+   ※ floating-bar__info-line を display:block にして
+     確実に2行になる仕組み */
+.floating-bar__info {
+  display: inline-block;
+  font-family: var(--f-serif);
+  line-height: 1.3;
+  padding-right: 6px;
+  text-align: left;
+}
+
+.floating-bar__info-line {
+  display: block;
+  white-space: nowrap;
+  font-size: 10px;
+  color: rgba(245, 232, 220, 0.9);
+  letter-spacing: 0.05em;
+}
+
+.floating-bar__info-line b {
+  color: var(--c-gold-light);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  margin-left: 2px;
+}
+
+.floating-bar__divider {
+  width: 1px;
+  height: 18px;
+  background: rgba(245, 232, 220, 0.3);
+}
+
+.floating-bar__cta-text {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.floating-bar__arrow {
+  font-size: 15px;
+  transition: transform var(--t-fast);
+}
+
+.floating-bar:hover .floating-bar__arrow {
+  transform: translateX(3px);
+}
+
+/* body 余白 */
+body {
+  padding-bottom: 84px;
+}
+
+
+
+/* ============================================
+   背景装飾：クリーム系セクションに豪華さを追加
+   ・やさしい光のグラデーション（深み）
+   ・四隅に水滴・葉っぱの SVG をふんわり配置
+============================================ */
+
+/* クリーム背景のセクションすべてに、光のグラデを追加 */
+.sec-02,
+.sec-04,
+.sec-07,
+.sec-08,
+.sec-09,
+.sec-11,
+.sec-14,
+.sec-16 {
+  background-color: var(--c-cream);
+  background-image:
+    radial-gradient(ellipse 320px 240px at 12% 18%, rgba(160, 205, 229, 0.22) 0%, transparent 65%),
+    radial-gradient(ellipse 280px 220px at 88% 82%, rgba(200, 165, 107, 0.16) 0%, transparent 65%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 右上に水滴の装飾 */
+.sec-02::before,
+.sec-04::before,
+.sec-07::before,
+.sec-08::before,
+.sec-09::before,
+.sec-11::before,
+.sec-14::before,
+.sec-16::before {
+  content: "";
+  position: absolute;
+  top: 50px;
+  right: 14px;
+  width: 56px;
+  height: 80px;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 60'%3E%3Cpath d='M20 4 C 10 22, 4 38, 4 46 C 4 54, 11 58, 20 58 C 29 58, 36 54, 36 46 C 36 38, 30 22, 20 4 Z' fill='%23A0CDE5' opacity='0.4'/%3E%3Cellipse cx='14' cy='42' rx='5' ry='7' fill='%23ffffff' opacity='0.5'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+/* 左下に葉っぱの装飾 */
+.sec-02::after,
+.sec-04::after,
+.sec-07::after,
+.sec-08::after,
+.sec-09::after,
+.sec-11::after,
+.sec-14::after,
+.sec-16::after {
+  content: "";
+  position: absolute;
+  bottom: 60px;
+  left: 14px;
+  width: 68px;
+  height: 68px;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 4 Q 36 14, 30 26 Q 22 38, 6 30 Q 2 16, 20 4 Z' fill='%23C5DCD0' opacity='0.7'/%3E%3Cpath d='M20 4 Q 22 18, 26 32' stroke='%239BC4B1' stroke-width='0.6' fill='none' opacity='0.8'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.75;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatGentle 7s ease-in-out infinite 1.5s;
+  transform: rotate(-20deg);
+}
+
+/* インナーコンテンツは装飾より前面に */
+.sec-02__inner,
+.sec-04__inner,
+.sec-07__inner,
+.sec-08__inner,
+.sec-09__inner,
+.sec-11__inner,
+.sec-14__inner,
+.sec-16__inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* やわらかい浮遊アニメ */
+@keyframes floatGentle {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-6px) rotate(-2deg); }
+}
+
+/* 葉っぱは初期 rotate があるので別 keyframe */
+.sec-02::after,
+.sec-04::after,
+.sec-07::after,
+.sec-08::after,
+.sec-09::after,
+.sec-11::after,
+.sec-14::after,
+.sec-16::after {
+  animation-name: floatLeaf;
+}
+
+@keyframes floatLeaf {
+  0%, 100% { transform: rotate(-20deg) translateY(0); }
+  50%      { transform: rotate(-15deg) translateY(-5px); }
+}
+
+/* ============================================
+   ネイビー系セクション：ゴールドの粒子を散らす
+============================================ */
+.sec-03,
+.sec-10,
+.sec-15 {
+  position: relative;
+  overflow: hidden;
+}
+
+.sec-03::before,
+.sec-10::before,
+.sec-15::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle 1.5px at 12% 18%, rgba(200, 165, 107, 0.6) 50%, transparent 60%),
+    radial-gradient(circle 1px at 85% 22%, rgba(200, 165, 107, 0.5) 50%, transparent 60%),
+    radial-gradient(circle 2px at 92% 78%, rgba(200, 165, 107, 0.55) 50%, transparent 60%),
+    radial-gradient(circle 1.2px at 8% 88%, rgba(200, 165, 107, 0.45) 50%, transparent 60%),
+    radial-gradient(circle 1px at 65% 45%, rgba(200, 165, 107, 0.5) 50%, transparent 60%),
+    radial-gradient(circle 1.5px at 30% 65%, rgba(200, 165, 107, 0.55) 50%, transparent 60%),
+    radial-gradient(ellipse 200px 160px at 80% 20%, rgba(200, 165, 107, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sec-03__inner,
+.sec-10__inner,
+.sec-15__inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================================
+   スカイブルー系セクション：泡の装飾
+============================================ */
+.sec-05,
+.sec-06,
+.sec-12,
+.sec-13 {
+  position: relative;
+  overflow: hidden;
+}
+
+.sec-05::before,
+.sec-06::before,
+.sec-12::before,
+.sec-13::before {
+  content: "";
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.7) 0%, rgba(160,205,229,0.3) 60%, transparent 80%);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+.sec-05::after,
+.sec-06::after,
+.sec-12::after,
+.sec-13::after {
+  content: "";
+  position: absolute;
+  bottom: 80px;
+  left: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.6) 0%, rgba(200,165,107,0.2) 70%, transparent 85%);
+  pointer-events: none;
+  z-index: 0;
+  animation: floatGentle 6.5s ease-in-out infinite 1s;
+}
+
+.sec-05__inner,
+.sec-06__inner,
+.sec-12__inner,
+.sec-13__inner {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* ============================================
+   Instagram DM 誘導ボタン（帯タイプ）
+============================================ */
+.ig-dm-banner {
+  background: linear-gradient(135deg, #FFFDF7 0%, #FBF1DC 100%);
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.ig-dm-banner--dark {
+  background: linear-gradient(135deg, #1E3A6B 0%, #16305C 100%);
+}
+
+.ig-dm-banner__text {
+  font-family: var(--f-serif);
+  font-size: 15px;
+  color: var(--c-navy);
+  margin-bottom: 16px;
+  letter-spacing: 0.05em;
+}
+
+.ig-dm-banner--dark .ig-dm-banner__text {
+  color: var(--c-cream);
+}
+
+.ig-dm-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #E1306C 0%, #C13584 50%, #833AB4 100%);
+  color: #fff;
+  font-family: var(--f-sans);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(225,48,108,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ig-dm-banner__btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(225,48,108,0.5);
+}
+
+.ig-dm-banner__icon {
+  flex-shrink: 0;
+}
+
+/* Instagram DM（インライン：CTA下） */
+.ig-dm-inline {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.ig-dm-inline__or {
+  font-family: var(--f-sans);
+  font-size: 12px;
+  color: rgba(245,232,220,0.7);
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.ig-dm-inline__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: transparent;
+  color: var(--c-cream);
+  font-family: var(--f-sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border: 1.5px solid rgba(225,48,108,0.6);
+  border-radius: 999px;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.ig-dm-inline__btn:hover {
+  background: rgba(225,48,108,0.15);
+  border-color: #E1306C;
+  transform: translateY(-2px);
+}
+
+.ig-dm-inline__icon {
+  flex-shrink: 0;
+}
+
+/* 明るい背景用（水色セクション内） */
+.ig-dm-inline--light {
+  margin-top: 28px;
+  margin-bottom: 8px;
+}
+
+.ig-dm-inline__or--light {
+  color: var(--c-navy);
+  opacity: 0.6;
+}
+
+.ig-dm-inline__btn--light {
+  color: var(--c-navy);
+  border: 1.5px solid rgba(225,48,108,0.5);
+  background: rgba(255,255,255,0.6);
+}
+
+.ig-dm-inline__btn--light:hover {
+  background: rgba(225,48,108,0.1);
+  border-color: #E1306C;
+  color: #C13584;
+}
